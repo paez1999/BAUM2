@@ -1,0 +1,5 @@
+LOAD_TEXT /Users/paez1/Downloads/BAUM2/Machine/data/message.txt
+LOAD_KEY /Users/paez1/Downloads/BAUM2/Machine/data/key.txt
+AES_ENCRYPT
+TO_BITMAP
+SAVE_IMAGE /Users/paez1/Downloads/BAUM2/Machine/data/encrypted.png

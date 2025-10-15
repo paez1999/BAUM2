@@ -1,0 +1,5 @@
+LOAD_IMAGE /Users/paez1/Downloads/BAUM2/Machine/data/encrypted.png
+EXTRACT_FROM_BITMAP
+LOAD_KEY /Users/paez1/Downloads/BAUM2/Machine/data/key.txt
+AES_DECRYPT
+SHOW_PLAINTEXT
